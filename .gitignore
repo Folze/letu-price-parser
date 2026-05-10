@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Результаты парсинга
+prices_detailed.txt
+prices_simple.txt
+articles_only.txt
+debug_*.html
+screenshot_*.png
+
+# Selenium
+geckodriver.log
+chromedriver.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
+.env
